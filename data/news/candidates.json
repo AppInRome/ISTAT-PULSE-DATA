@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:16:28.540232+00:00",
+  "generated_at": "2026-12-04T03:09:58.640760+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,17 +14,17 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 47
+      "items_fetched": 51
     },
     {
       "radar": "Google News - economia lavoro",
       "status": "radar_fetched",
-      "items_fetched": 61
+      "items_fetched": 59
     },
     {
       "radar": "Google News - salute scuola ambiente",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 61
     },
     {
       "radar": "Repubblica Economia",
@@ -59,32 +59,32 @@
     {
       "radar": "Google News - Italia economia e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 91
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Italia lavoro e imprese",
       "status": "radar_fetched",
-      "items_fetched": 30
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Italia salute e welfare",
       "status": "radar_fetched",
-      "items_fetched": 45
+      "items_fetched": 40
     },
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 67
+      "items_fetched": 60
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
       "status": "radar_fetched",
-      "items_fetched": 71
+      "items_fetched": 72
     },
     {
       "radar": "Google News - Italia popolazione e territori",
       "status": "radar_fetched",
-      "items_fetched": 32
+      "items_fetched": 56
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
@@ -114,7 +114,7 @@
     {
       "radar": "PULSE osservatori ufficiali 6/9",
       "status": "radar_fetched",
-      "items_fetched": 90
+      "items_fetched": 87
     },
     {
       "radar": "PULSE osservatori ufficiali 7/9",
@@ -129,12 +129,12 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 9
+      "items_fetched": 16
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 34
+      "items_fetched": 68
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 79
+      "items_fetched": 50
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 43
+      "items_fetched": 55
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -173,8 +173,8 @@
     },
     {
       "radar": "CNR - Notizie ufficiali",
-      "status": "radar_fetched",
-      "items_fetched": 20
+      "status": "radar_error",
+      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -259,12 +259,12 @@
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 47
+      "items_fetched": 29
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
-      "status": "radar_fetched",
-      "items_fetched": 27
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -293,8 +293,8 @@
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 06",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 07",
@@ -363,8 +363,8 @@
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 20",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     }
   ]
 }
