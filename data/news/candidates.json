@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T15:40:26.640592+00:00",
+  "generated_at": "2026-12-06T16:22:32.125725+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -13,8 +13,8 @@
     },
     {
       "radar": "Google News - statistiche Italia",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - economia lavoro",
@@ -69,7 +69,7 @@
     {
       "radar": "Google News - Italia salute e welfare",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 61
     },
     {
       "radar": "Google News - Italia scuola e università",
@@ -129,7 +129,7 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 10
+      "items_fetched": 9
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 48
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 39
+      "items_fetched": 45
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -203,8 +203,8 @@
     },
     {
       "radar": "Repubblica - Homepage",
-      "status": "radar_fetched",
-      "items_fetched": 30
+      "status": "radar_error",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "radar": "Il Messaggero - Notizie",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 19
+      "items_fetched": 14
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -254,7 +254,7 @@
     {
       "radar": "Google News - Fanpage dati e statistiche",
       "status": "radar_fetched",
-      "items_fetched": 99
+      "items_fetched": 97
     },
     {
       "radar": "Google News - Tasse redditi casa",
@@ -264,7 +264,7 @@
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 52
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
