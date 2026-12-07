@@ -4,7 +4,7 @@
   "error_sources": 2,
   "events": 424,
   "feed_sources": 14,
-  "generated_at": "2026-12-07T01:17:44.820834+00:00",
+  "generated_at": "2026-12-07T20:50:32.838737+00:00",
   "pillars": [
     "Crisi climatica e decarbonizzazione",
     "Economia circolare",
@@ -16,7 +16,7 @@
   ],
   "sources": {
     "ACI - Open data mobilità e parco veicoli": {
-      "checked_at": "2026-12-07T01:13:02.170866+00:00",
+      "checked_at": "2026-12-07T20:46:09.620172+00:00",
       "data_reference_year": "2025",
       "http_ok": true,
       "licence": "CC BY 4.0",
@@ -103,7 +103,7 @@
           "year": 2023
         }
       ],
-      "checked_at": "2026-12-07T01:13:15.058815+00:00",
+      "checked_at": "2026-12-07T20:46:22.732349+00:00",
       "detailed_workbooks_through": 2021,
       "errors": [
         {
@@ -229,7 +229,7 @@
       "url": "https://www.arera.it/dati-e-statistiche/dettaglio/rqsii"
     },
     "Copernicus - Climate Data Store": {
-      "checked_at": "2026-12-07T01:13:15.058874+00:00",
+      "checked_at": "2026-12-07T20:46:22.732400+00:00",
       "dataset": "ERA5 monthly averaged data on single levels",
       "dataset_id": "reanalysis-era5-single-levels-monthly-means",
       "frequency": "Mensile",
@@ -240,14 +240,14 @@
       "url": "https://cds.climate.copernicus.eu/"
     },
     "EEA - Dati ambientali europei": {
-      "checked_at": "2026-12-07T01:15:28.141582+00:00",
+      "checked_at": "2026-12-07T20:48:39.623333+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: HTTP Error 503: Service Temporarily Unavailable",
       "pillar": "Crisi climatica e decarbonizzazione",
       "status": "error",
       "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/d22b842a-53f7-4c63-aa94-74d5fa1f4d40"
     },
     "ENEA - Rapporto annuale efficienza energetica": {
-      "checked_at": "2026-12-07T01:15:39.103660+00:00",
+      "checked_at": "2026-12-07T20:48:50.211100+00:00",
       "failed_regions": [],
       "http_ok": true,
       "note": "RAEE 2026: 20/20 schede regionali acquisite; 3 segnali PULSE da serie TEE 2015-2025.",
@@ -459,7 +459,7 @@
       "url": "https://www.efficienzaenergetica.enea.it/vi-segnaliamo/rapporto-annuale-sullefficienza-energetica-2026-schede-regionali.html"
     },
     "Eurostat - Statistiche ambientali ed energia": {
-      "checked_at": "2026-12-07T01:15:42.707243+00:00",
+      "checked_at": "2026-12-07T20:48:53.326058+00:00",
       "note": "3/3 dataset Eurostat collegati; 3 segnali PULSE emessi.",
       "pillar": "Multi-pilastro GREEN",
       "series": [
@@ -489,7 +489,7 @@
       "url": "https://ec.europa.eu/eurostat/web/environment"
     },
     "GSE - Statistiche delle rinnovabili": {
-      "checked_at": "2026-12-07T01:15:43.687337+00:00",
+      "checked_at": "2026-12-07T20:48:54.260502+00:00",
       "direct_official_document": "https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Rapporto%20Statistico%20GSE%20-%20Energia%20da%20FER%20in%20Italia%20-%20anno%202024.pdf",
       "fallback_last_good": true,
       "frequency": "Annuale",
@@ -533,7 +533,7 @@
       "url": "https://www.gse.it/dati-e-scenari/statistiche"
     },
     "ISPRA - Catasto nazionale rifiuti": {
-      "checked_at": "2026-12-07T01:15:52.584608+00:00",
+      "checked_at": "2026-12-07T20:49:03.645120+00:00",
       "failed_years": [],
       "frequency": "Annuale",
       "http_ok": true,
@@ -774,7 +774,7 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-07T01:15:56.431050+00:00",
+      "checked_at": "2026-12-07T20:49:07.396579+00:00",
       "document_url": "https://www.snpambiente.it/wp-content/uploads/2026/10/consumo_suolo_2026_dati_principali-1.xlsx",
       "frequency": "Annuale",
       "http_ok": true,
@@ -1029,20 +1029,20 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-07T01:15:58.020311+00:00",
+      "checked_at": "2026-12-07T20:49:09.015406+00:00",
       "frequency": "Periodico / secondo aggiornamento IFFI-IdroGEO",
       "http_ok": true,
       "latest_period": "Inventario corrente",
       "note": "IdroGEO collegato e verificato tramite i pacchetti OpenData ufficiali IFFI (GeoJSON e Shapefile). Fonte territoriale a dettaglio puntuale/comunale, provinciale, regionale e nazionale. Aggiornamento periodico secondo gli aggiornamenti dell'inventario IFFI/IdroGEO; non viene forzata una frequenza annuale perché la fonte è un inventario geospaziale corrente e non una serie storica annuale omogenea.",
       "packages": [
         {
-          "content_length": 33754036.0,
+          "content_length": 33744780.0,
           "content_type": "application/zip",
           "name": "IFFI landslide points GeoJSON",
           "url": "https://idrogeo.isprambiente.it/opendata/frane/frane_piff_ispra_opendata.json.zip"
         },
         {
-          "content_length": 38143035.0,
+          "content_length": 38137026.0,
           "content_type": "application/zip",
           "name": "IFFI landslide points Shapefile",
           "url": "https://idrogeo.isprambiente.it/opendata/frane/frane_piff_ispra_opendata.zip"
@@ -1068,7 +1068,7 @@
       "administrative_levels": [
         "Italia"
       ],
-      "checked_at": "2026-12-07T01:15:58.020888+00:00",
+      "checked_at": "2026-12-07T20:49:09.016023+00:00",
       "frequency": "Annuale",
       "http_ok": true,
       "latest_period": "2025",
@@ -1105,9 +1105,9 @@
       "candidate_downloads": [
         "https://emissioni.sina.isprambiente.it/wp-content/uploads/2026/04/Emissioni-GHG-Sintesi-2026.xlsx"
       ],
-      "checked_at": "2026-12-07T01:16:02.657535+00:00",
+      "checked_at": "2026-12-07T20:49:13.581548+00:00",
       "http_ok": true,
-      "landing_sha256": "d2e085eeb91b32f7b8834b6e0617078c58a30a34bb85704d9df8443f45bdc355",
+      "landing_sha256": "7fb8320d3f696190e371b730c361d8808d379136a3a101a3555142f1b5038437",
       "latest_period": "2024",
       "note": "Inventario GHG ISPRA 1990-2024 acquisito dal workbook ufficiale; 2 serie monitorate e 2 segnali PULSE.",
       "pillar": "Crisi climatica e decarbonizzazione",
@@ -1142,7 +1142,7 @@
       "url": "https://emissioni.sina.isprambiente.it/serie-storiche-emissioni-di-gas-serra-sintesi/"
     },
     "ISPRA - Risorse idriche": {
-      "checked_at": "2026-12-07T01:16:04.164096+00:00",
+      "checked_at": "2026-12-07T20:49:14.892985+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: HTTP Error 404: Not Found",
       "pillar": "Risorse idriche e suolo",
       "status": "error",
@@ -1156,7 +1156,7 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-07T01:16:11.375076+00:00",
+      "checked_at": "2026-12-07T20:49:21.709553+00:00",
       "frequency": "Annuale; dati quasi-real-time aggiornati giornalmente",
       "http_ok": true,
       "latest_assessment_period": "2025",
@@ -1204,7 +1204,7 @@
         "Comuni capoluogo di provincia",
         "Città metropolitane"
       ],
-      "checked_at": "2026-12-07T01:16:14.875073+00:00",
+      "checked_at": "2026-12-07T20:49:24.875359+00:00",
       "frequency": "Annuale",
       "http_ok": true,
       "latest_period": "2024",
@@ -5947,7 +5947,7 @@
       "candidate_downloads": [
         "https://www.istat.it/wp-content/uploads/2026/07/Misure-statistiche-2004-2026.xlsx"
       ],
-      "checked_at": "2026-12-07T01:16:20.355309+00:00",
+      "checked_at": "2026-12-07T20:49:30.237298+00:00",
       "note": "Dataset Istat SDGs 2004-2026 acquisito: 71 serie nazionali GREEN semanticamente classificate; 36 segnali PULSE.",
       "pillar": "Multi-pilastro GREEN",
       "series": [
@@ -6743,7 +6743,7 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-07T01:17:35.459437+00:00",
+      "checked_at": "2026-12-07T20:50:24.502209+00:00",
       "frequency": "Archivio / snapshot; aggiornamento non corrente",
       "http_ok": true,
       "latest_period": "2018-01-01",
@@ -6776,9 +6776,9 @@
         "https://www.istat.it/wp-content/uploads/2026/03/Istat-GMA2026-Tavole-1.xlsx",
         "https://www.istat.it/wp-content/uploads/2026/03/Istat-GMA2026-Mappe.xlsx"
       ],
-      "checked_at": "2026-12-07T01:17:39.873347+00:00",
+      "checked_at": "2026-12-07T20:50:28.702929+00:00",
       "http_ok": true,
-      "landing_sha256": "1a180e8ecd52aa0ee2591ae3b69cb01f4fe9b54c56c4ac51e993fc4b4b3e0bb7",
+      "landing_sha256": "496eaeadf71418bf7f6cb535bbad988eee774dfaf6bab94febbe1135007fdb72",
       "latest_release": "2026-03-20",
       "note": "Tavole ufficiali Acqua 2026 acquisite; 27 serie regionali pluriennali lette da Tavola 10; 17 segnali PULSE.",
       "pillar": "Risorse idriche e suolo",
@@ -7066,7 +7066,7 @@
       "url": "https://www.istat.it/comunicato-stampa/le-statistiche-sullacqua-anni-2023-2025/"
     },
     "Terna - Portale Dati del sistema elettrico": {
-      "checked_at": "2026-12-07T01:17:44.814122+00:00",
+      "checked_at": "2026-12-07T20:50:32.832394+00:00",
       "frequency": "Annuale",
       "http_ok": true,
       "latest_period": "2025",
