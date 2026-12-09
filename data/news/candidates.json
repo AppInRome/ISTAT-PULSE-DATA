@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T21:00:54.025131+00:00",
+  "generated_at": "2026-12-09T22:26:18.198152+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -19,12 +19,12 @@
     {
       "radar": "Google News - economia lavoro",
       "status": "radar_fetched",
-      "items_fetched": 59
+      "items_fetched": 60
     },
     {
       "radar": "Google News - salute scuola ambiente",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 63
     },
     {
       "radar": "Repubblica Economia",
@@ -74,7 +74,7 @@
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 57
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
@@ -84,7 +84,7 @@
     {
       "radar": "Google News - Italia popolazione e territori",
       "status": "radar_fetched",
-      "items_fetched": 37
+      "items_fetched": 36
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
@@ -93,8 +93,8 @@
     },
     {
       "radar": "PULSE osservatori ufficiali 2/9",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE osservatori ufficiali 3/9",
@@ -103,8 +103,8 @@
     },
     {
       "radar": "PULSE osservatori ufficiali 4/9",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE osservatori ufficiali 5/9",
@@ -134,7 +134,7 @@
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 65
+      "items_fetched": 64
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -144,7 +144,7 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 47
+      "items_fetched": 48
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
@@ -174,7 +174,7 @@
     {
       "radar": "CNR - Notizie ufficiali",
       "status": "radar_error",
-      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
+      "error": "HTTP Error 500: Service unavailable (with message)"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -228,8 +228,8 @@
     },
     {
       "radar": "Google News - MSN Italia dati statistici",
-      "status": "radar_fetched",
-      "items_fetched": 17
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -248,8 +248,8 @@
     },
     {
       "radar": "Google News - Milano Finanza dati",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Fanpage dati e statistiche",
@@ -259,12 +259,12 @@
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 58
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 63
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -293,8 +293,8 @@
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 06",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 07",
@@ -313,8 +313,8 @@
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 10",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 11",
@@ -323,18 +323,18 @@
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 12",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 13",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 14",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 15",
@@ -343,13 +343,13 @@
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 16",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 99
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 17",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 18",

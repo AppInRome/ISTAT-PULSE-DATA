@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-09T21:00:53+00:00",
+  "checked_at": "2026-12-09T22:26:17+00:00",
   "green": {
     "editorial_news_index": "data/news/green_index.json",
     "events": "data/pulse_events.tsv",
@@ -26,13 +26,13 @@
   "schema_version": "pulse-data-route-v1",
   "sections": {
     "green": {
-      "last_attempt_at": "2026-12-08T19:34:43+00:00",
+      "last_attempt_at": "2026-12-09T22:29:57+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "status": "degraded"
     },
     "notizie": {
-      "last_attempt_at": "2026-12-09T21:01:05+00:00",
-      "last_success_at": "2026-12-09T21:01:05+00:00",
+      "last_attempt_at": "2026-12-09T22:26:28+00:00",
+      "last_success_at": "2026-12-09T22:26:28+00:00",
       "status": "ok"
     },
     "regioni": {
@@ -41,7 +41,7 @@
       "status": "ok"
     },
     "territori": {
-      "last_attempt_at": "2026-12-08T19:35:46+00:00",
+      "last_attempt_at": "2026-12-09T22:30:28+00:00",
       "last_success_at": "2026-11-28T16:20:55+00:00",
       "status": "degraded"
     }
