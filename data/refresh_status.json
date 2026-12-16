@@ -1,5 +1,5 @@
 {
-  "last_check_at": "2026-12-15T23:33:24+00:00",
+  "last_check_at": "2026-12-16T02:20:48+00:00",
   "latest_check_errors": 0,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
@@ -41,17 +41,17 @@
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 13549,
+      "articles_total": 13641,
       "feeds_configured": 73,
-      "feeds_failed": 4,
-      "feeds_reached": 69,
-      "ieri": 605,
+      "feeds_failed": 6,
+      "feeds_reached": 67,
+      "ieri": 631,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-15T21:39:29+00:00",
-      "last_success_at": "2026-12-15T21:39:29+00:00",
+      "last_attempt_at": "2026-12-16T02:21:02+00:00",
+      "last_success_at": "2026-12-16T02:21:02+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 560,
+      "oggi": 19,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
