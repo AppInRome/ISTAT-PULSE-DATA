@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:08:22.493944+00:00",
+  "generated_at": "2026-12-18T22:00:04.244956+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -19,12 +19,12 @@
     {
       "radar": "Google News - economia lavoro",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 55
     },
     {
       "radar": "Google News - salute scuola ambiente",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 63
     },
     {
       "radar": "Repubblica Economia",
@@ -38,13 +38,13 @@
     },
     {
       "radar": "Google News - Adnkronos dati e statistiche",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Sole 24 Ore dati e statistiche",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Repubblica dati e statistiche",
@@ -74,7 +74,7 @@
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 66
+      "items_fetched": 64
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
@@ -84,7 +84,7 @@
     {
       "radar": "Google News - Italia popolazione e territori",
       "status": "radar_fetched",
-      "items_fetched": 63
+      "items_fetched": 65
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
@@ -129,12 +129,12 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 35
+      "items_fetched": 38
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 59
+      "items_fetched": 60
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -149,7 +149,7 @@
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 65
+      "items_fetched": 64
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -169,7 +169,7 @@
     {
       "radar": "Il Sole 24 Ore - Italia Attualità",
       "status": "radar_fetched",
-      "items_fetched": 35
+      "items_fetched": 34
     },
     {
       "radar": "CNR - Notizie ufficiali",
@@ -194,7 +194,7 @@
     {
       "radar": "ANSA - Notizie",
       "status": "radar_fetched",
-      "items_fetched": 39
+      "items_fetched": 40
     },
     {
       "radar": "AGI - Notizie",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 15
+      "items_fetched": 14
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -259,7 +259,7 @@
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 54
+      "items_fetched": 52
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
@@ -318,8 +318,8 @@
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 11",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 12",
