@@ -1,5 +1,5 @@
 {
-  "last_check_at": "2026-12-19T07:52:16+00:00",
+  "last_check_at": "2026-12-19T09:29:43+00:00",
   "latest_check_errors": 0,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
@@ -58,20 +58,19 @@
     },
     "regioni": {
       "coverage": {
-        "latest_period": "2026-08",
+        "latest_period": "2026-09",
         "municipalities_latest": 7894,
         "municipalities_registry": 7894,
-        "observations": 3080
+        "observations": 3528
       },
-      "error": "generate_pulse_events.py: uscita 1",
-      "events_added_or_updated": 0,
-      "events_validated": 259,
-      "last_attempt_at": "2026-12-18T10:01:01+00:00",
-      "last_success_at": "2026-12-17T10:15:10+00:00",
-      "latest_period": "2026-08",
+      "events_added_or_updated": 266,
+      "events_validated": 266,
+      "last_attempt_at": "2026-12-19T09:33:52+00:00",
+      "last_success_at": "2026-12-19T09:33:52+00:00",
+      "latest_period": "2026-09",
       "message": "DEMO: acquisizione e motore statistico originali, nessuna generazione forzata.",
-      "observations_new_or_revised": 0,
-      "status": "error"
+      "observations_new_or_revised": 1349,
+      "status": "ok"
     },
     "territori": {
       "connected_series": 4,

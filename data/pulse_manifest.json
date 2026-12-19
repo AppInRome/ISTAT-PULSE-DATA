@@ -36,15 +36,15 @@
       2025
     ],
     "demo_coverage": {
-      "latest_period": "2026-08",
+      "latest_period": "2026-09",
       "municipalities_latest": 7894,
       "municipalities_registry": 7894,
-      "observations": 3080
+      "observations": 3528
     },
     "disclaimer": "Prototipo indipendente basato su dati pubblici ISTAT. Non è un prodotto ufficiale ISTAT.",
-    "feed_events": 259,
-    "feed_sha256": "8aaf60a02b3f78fa01aa0cb2498644d3588ff6351caaf2e4f369a986a1dd1cb1",
-    "generated_at": "2026-12-17T10:15:10.365136+00:00",
+    "feed_events": 266,
+    "feed_sha256": "20b0b8ffc07354310b0ab3c17e8c119b57b942c2a24e83d089fea50e68fb4dec",
+    "generated_at": "2026-12-19T09:33:51.474683+00:00",
     "indicators": [
       "Emigrati per altro comune",
       "Emigrati per l'estero",
@@ -53,10 +53,10 @@
       "Morti",
       "Nati vivi"
     ],
-    "latest_period": "2026-08",
+    "latest_period": "2026-09",
     "latest_period_provisional": true,
     "quality_A_municipalities": 7493,
-    "source_period": "2019-2026-08",
+    "source_period": "2019-2026-09",
     "sources": [
       {
         "bytes": 4312514,
@@ -118,8 +118,8 @@
       {
         "endpoint": "https://demo.istat.it/app/RPCCerca.php",
         "method": "official_query_api",
-        "months": 8,
-        "municipality_month_rows": 63152,
+        "months": 9,
+        "municipality_month_rows": 71046,
         "provisional": true,
         "url": "https://demo.istat.it/app/?a=2026&i=D7B&l=it",
         "year": 2026
@@ -132,7 +132,7 @@
     "ACI - Open data mobilità e parco veicoli": 4,
     "ARERA - Statistiche del servizio idrico": 3,
     "Copernicus - Climate Data Store": 2,
-    "DEMO ISTAT — Bilancio demografico mensile": 390,
+    "DEMO ISTAT — Bilancio demografico mensile": 656,
     "EEA - Dati ambientali europei": 1,
     "ENEA - Rapporto annuale efficienza energetica": 3,
     "Eurostat - Statistiche ambientali ed energia": 4,
@@ -149,9 +149,9 @@
     "IstatData SDMX — ISTAT": 59,
     "Terna - Portale Dati del sistema elettrico": 5
   },
-  "feed_events": 895,
-  "feed_sha256": "e3cd64ffb89b85c0d0477455c7c90c8403561f9200b7e3d7a25c0f9cdb3b3cae",
-  "generated_at": "2026-12-15T03:40:40+00:00",
+  "feed_events": 1161,
+  "feed_sha256": "117ad0c6873ecf3e2ff96cd7095bbb3d82410287932229a263709b6897483027",
+  "generated_at": "2026-12-19T09:33:52+00:00",
   "green_events": 446,
   "historical_sources_excluded": [
     "BES dei territori — ISTAT"
@@ -700,13 +700,13 @@
       }
     ]
   },
-  "last_checked_at": "2026-12-18T22:49:55+00:00",
+  "last_checked_at": "2026-12-19T09:33:52+00:00",
   "latest_period": "2026-11",
   "latest_period_by_source": {
     "ACI - Open data mobilità e parco veicoli": "2025",
     "ARERA - Statistiche del servizio idrico": "2023",
     "Copernicus - Climate Data Store": "2026-09",
-    "DEMO ISTAT — Bilancio demografico mensile": "2026-08",
+    "DEMO ISTAT — Bilancio demografico mensile": "2026-09",
     "EEA - Dati ambientali europei": "2024",
     "ENEA - Rapporto annuale efficienza energetica": "2025",
     "Eurostat - Statistiche ambientali ed energia": "2025",
