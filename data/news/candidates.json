@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:06:09.030548+00:00",
+  "generated_at": "2026-12-19T20:16:21.641019+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -13,13 +13,13 @@
     },
     {
       "radar": "Google News - statistiche Italia",
-      "status": "radar_fetched",
-      "items_fetched": 66
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - economia lavoro",
       "status": "radar_fetched",
-      "items_fetched": 56
+      "items_fetched": 55
     },
     {
       "radar": "Google News - salute scuola ambiente",
@@ -68,8 +68,8 @@
     },
     {
       "radar": "Google News - Italia salute e welfare",
-      "status": "radar_fetched",
-      "items_fetched": 61
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Italia scuola e università",
@@ -78,13 +78,13 @@
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
-      "status": "radar_fetched",
-      "items_fetched": 98
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Italia popolazione e territori",
       "status": "radar_fetched",
-      "items_fetched": 58
+      "items_fetched": 57
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
@@ -123,18 +123,18 @@
     },
     {
       "radar": "PULSE osservatori ufficiali 8/9",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 54
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 63
+      "items_fetched": 66
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 60
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 53
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 13
+      "items_fetched": 12
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -238,18 +238,18 @@
     },
     {
       "radar": "Google News - AGI ricerche e dati",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Il Messaggero statistiche",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Milano Finanza dati",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - Fanpage dati e statistiche",
@@ -264,7 +264,7 @@
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 61
+      "items_fetched": 60
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -318,8 +318,8 @@
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 11",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 12",
