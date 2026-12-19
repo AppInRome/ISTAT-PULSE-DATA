@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T22:06:54.390658+00:00",
+  "generated_at": "2026-12-19T23:09:46.090788+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 65
+      "items_fetched": 62
     },
     {
       "radar": "Google News - economia lavoro",
@@ -24,7 +24,7 @@
     {
       "radar": "Google News - salute scuola ambiente",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 63
     },
     {
       "radar": "Repubblica Economia",
@@ -84,7 +84,7 @@
     {
       "radar": "Google News - Italia popolazione e territori",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 56
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
@@ -129,7 +129,7 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 54
+      "items_fetched": 56
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
@@ -173,8 +173,8 @@
     },
     {
       "radar": "CNR - Notizie ufficiali",
-      "status": "radar_fetched",
-      "items_fetched": 20
+      "status": "radar_error",
+      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 11
+      "items_fetched": 10
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -264,7 +264,7 @@
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 61
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
