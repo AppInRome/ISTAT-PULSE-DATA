@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:01:55.145777+00:00",
+  "generated_at": "2026-12-22T01:23:48.328611+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 60
     },
     {
       "radar": "Google News - economia lavoro",
@@ -23,8 +23,8 @@
     },
     {
       "radar": "Google News - salute scuola ambiente",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 59
     },
     {
       "radar": "Repubblica Economia",
@@ -53,8 +53,8 @@
     },
     {
       "radar": "Google News - Corriere dati e statistiche",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Italia economia e famiglie",
@@ -69,17 +69,17 @@
     {
       "radar": "Google News - Italia salute e welfare",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 63
     },
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 63
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 76
     },
     {
       "radar": "Google News - Italia popolazione e territori",
@@ -88,8 +88,8 @@
     },
     {
       "radar": "PULSE osservatori ufficiali 1/9",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE osservatori ufficiali 2/9",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 64
+      "items_fetched": 68
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 44
+      "items_fetched": 49
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -228,8 +228,8 @@
     },
     {
       "radar": "Google News - MSN Italia dati statistici",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 10
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -238,8 +238,8 @@
     },
     {
       "radar": "Google News - AGI ricerche e dati",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 86
     },
     {
       "radar": "Google News - Il Messaggero statistiche",
@@ -254,12 +254,12 @@
     {
       "radar": "Google News - Fanpage dati e statistiche",
       "status": "radar_fetched",
-      "items_fetched": 86
+      "items_fetched": 87
     },
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 54
+      "items_fetched": 56
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
@@ -268,13 +268,13 @@
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 02",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 03",
@@ -288,8 +288,8 @@
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 05",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 06",
@@ -308,8 +308,8 @@
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 09",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 10",
