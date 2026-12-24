@@ -1,12 +1,12 @@
 {
-  "last_check_at": "2026-12-24T13:54:24+00:00",
-  "latest_check_errors": 0,
+  "last_check_at": "2026-12-24T14:50:35+00:00",
+  "latest_check_errors": 2,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
     "green": {
       "events_added_or_updated": 0,
-      "events_validated": 58,
-      "last_attempt_at": "2026-12-23T15:08:54+00:00",
+      "events_validated": 43,
+      "last_attempt_at": "2026-12-24T15:06:29+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "message": "Controllo Green: cache e credenziali mancanti non sono nuovi dati.",
       "sources_blocked": [
@@ -29,6 +29,12 @@
           "status": "feed"
         },
         {
+          "error": "Errore di collegamento nell'ultimo refresh: ISPRA suolo: workbook regionale non valido; Remote end closed connection without response",
+          "latest_period": "",
+          "source": "ISPRA - Consumo di suolo e indicatori territoriali",
+          "status": "error"
+        },
+        {
           "error": "Errore di collegamento nell'ultimo refresh: HTTP Error 404: Not Found",
           "latest_period": "",
           "source": "ISPRA - Risorse idriche",
@@ -47,7 +53,7 @@
           "status": "error"
         },
         {
-          "error": "Errore di collegamento nell'ultimo refresh: HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7f7d35ba9dd0>, 'Connection to www.istat.it timed out. (connect timeout=60)'))",
+          "error": "Errore di collegamento nell'ultimo refresh: HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7fccd315d090>, 'Connection to www.istat.it timed out. (connect timeout=60)'))",
           "latest_period": "",
           "source": "ISTAT - Mappa dei rischi dei comuni italiani",
           "status": "error"
@@ -59,23 +65,23 @@
           "status": "error"
         }
       ],
-      "sources_error": 6,
+      "sources_error": 7,
       "sources_total": 19,
-      "sources_with_events": 11,
+      "sources_with_events": 10,
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 18767,
+      "articles_total": 18798,
       "feeds_configured": 73,
-      "feeds_failed": 6,
-      "feeds_reached": 67,
-      "ieri": 560,
+      "feeds_failed": 5,
+      "feeds_reached": 68,
+      "ieri": 563,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-24T13:54:40+00:00",
-      "last_success_at": "2026-12-24T13:54:40+00:00",
+      "last_attempt_at": "2026-12-24T14:50:50+00:00",
+      "last_success_at": "2026-12-24T14:50:50+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 198,
+      "oggi": 224,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
@@ -98,22 +104,19 @@
       "status": "error"
     },
     "territori": {
-      "connected_series": 4,
-      "deferred_series": 17,
-      "events_added_or_updated": 1,
+      "connected_series": 3,
+      "deferred_series": 18,
+      "events_added_or_updated": 0,
       "events_validated": 21,
       "failed_series": 0,
-      "fallback_series": 17,
-      "last_attempt_at": "2026-12-23T15:10:29+00:00",
+      "fallback_series": 18,
+      "last_attempt_at": "2026-12-24T15:07:09+00:00",
       "last_success_at": "2026-11-28T16:20:55+00:00",
       "message": "SDMX: serie non previste nel lotto distinte da errori e ultimo periodo verificato.",
-      "observations_new_or_revised": 1,
+      "observations_new_or_revised": 0,
       "stale_or_failed_series": [
-        "Prezzi al consumo NIC",
         "Fatturato dei servizi",
         "Vendite al dettaglio",
-        "Clima di fiducia delle imprese",
-        "Fiducia dei consumatori",
         "Prezzi all'importazione",
         "Arrivi turistici",
         "Presenze turistiche"

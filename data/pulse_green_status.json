@@ -1,10 +1,10 @@
 {
   "connected_sources": 1,
   "credential_required": 1,
-  "error_sources": 6,
-  "events": 58,
-  "feed_sources": 11,
-  "generated_at": "2026-12-23T15:08:54.692563+00:00",
+  "error_sources": 7,
+  "events": 43,
+  "feed_sources": 10,
+  "generated_at": "2026-12-24T15:06:29.082830+00:00",
   "pillars": [
     "Crisi climatica e decarbonizzazione",
     "Economia circolare",
@@ -16,7 +16,7 @@
   ],
   "sources": {
     "ACI - Open data mobilità e parco veicoli": {
-      "checked_at": "2026-12-23T14:53:27.126269+00:00",
+      "checked_at": "2026-12-24T14:50:56.972867+00:00",
       "data_reference_year": "2025",
       "http_ok": true,
       "licence": "CC BY 4.0",
@@ -103,7 +103,7 @@
           "year": 2023
         }
       ],
-      "checked_at": "2026-12-23T14:53:40.279524+00:00",
+      "checked_at": "2026-12-24T14:51:10.543205+00:00",
       "detailed_workbooks_through": 2021,
       "errors": [
         {
@@ -229,7 +229,7 @@
       "url": "https://www.arera.it/dati-e-statistiche/dettaglio/rqsii"
     },
     "Copernicus - Climate Data Store": {
-      "checked_at": "2026-12-23T14:53:40.279565+00:00",
+      "checked_at": "2026-12-24T14:51:10.543270+00:00",
       "dataset": "ERA5 monthly averaged data on single levels",
       "dataset_id": "reanalysis-era5-single-levels-monthly-means",
       "frequency": "Mensile",
@@ -240,14 +240,14 @@
       "url": "https://cds.climate.copernicus.eu/"
     },
     "EEA - Dati ambientali europei": {
-      "checked_at": "2026-12-23T14:53:52.052745+00:00",
+      "checked_at": "2026-12-24T14:51:21.895836+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: HTTP Error 503: Service Temporarily Unavailable",
       "pillar": "Crisi climatica e decarbonizzazione",
       "status": "error",
       "url": "https://www.eea.europa.eu/en/datahub/datahubitem-view/d22b842a-53f7-4c63-aa94-74d5fa1f4d40"
     },
     "ENEA - Rapporto annuale efficienza energetica": {
-      "checked_at": "2026-12-23T14:54:05.467772+00:00",
+      "checked_at": "2026-12-24T14:51:33.753911+00:00",
       "failed_regions": [],
       "http_ok": true,
       "note": "RAEE 2026: 20/20 schede regionali acquisite; 3 segnali PULSE da serie TEE 2015-2025.",
@@ -459,7 +459,7 @@
       "url": "https://www.efficienzaenergetica.enea.it/vi-segnaliamo/rapporto-annuale-sullefficienza-energetica-2026-schede-regionali.html"
     },
     "Eurostat - Statistiche ambientali ed energia": {
-      "checked_at": "2026-12-23T14:54:09.313741+00:00",
+      "checked_at": "2026-12-24T14:51:36.910114+00:00",
       "note": "3/3 dataset Eurostat collegati; 3 segnali PULSE emessi.",
       "pillar": "Multi-pilastro GREEN",
       "series": [
@@ -489,7 +489,7 @@
       "url": "https://ec.europa.eu/eurostat/web/environment"
     },
     "GSE - Statistiche delle rinnovabili": {
-      "checked_at": "2026-12-23T14:54:10.048704+00:00",
+      "checked_at": "2026-12-24T14:51:37.778957+00:00",
       "direct_official_document": "https://www.gse.it/documenti_site/Documenti%20GSE/Rapporti%20statistici/Rapporto%20Statistico%20GSE%20-%20Energia%20da%20FER%20in%20Italia%20-%20anno%202024.pdf",
       "fallback_last_good": true,
       "frequency": "Annuale",
@@ -533,7 +533,7 @@
       "url": "https://www.gse.it/dati-e-scenari/statistiche"
     },
     "ISPRA - Catasto nazionale rifiuti": {
-      "checked_at": "2026-12-23T14:54:19.190809+00:00",
+      "checked_at": "2026-12-24T14:51:47.276863+00:00",
       "failed_years": [],
       "frequency": "Annuale",
       "http_ok": true,
@@ -768,258 +768,10 @@
       "url": "https://www.catasto-rifiuti.isprambiente.it/index.php?advice=si&pg=downloadComune"
     },
     "ISPRA - Consumo di suolo e indicatori territoriali": {
-      "administrative_levels": [
-        "Comune",
-        "Provincia",
-        "Regione",
-        "Italia"
-      ],
-      "checked_at": "2026-12-23T14:54:23.391485+00:00",
-      "document_url": "https://www.snpambiente.it/wp-content/uploads/2026/10/consumo_suolo_2026_dati_principali-1.xlsx",
-      "frequency": "Annuale",
-      "http_ok": true,
-      "latest_period": "2025",
-      "latest_region_soil_share_pct": {
-        "Abruzzo": 5.070062638163033,
-        "Basilicata": 3.22889016587943,
-        "Calabria": 5.11122581157254,
-        "Campania": 10.65466134283557,
-        "Emilia-Romagna": 8.95296433836357,
-        "Friuli-Venezia Giulia": 8.069732376134404,
-        "Italia": 7.192595752568258,
-        "Lazio": 8.3292871910563,
-        "Liguria": 7.307178738683122,
-        "Lombardia": 12.26783700751439,
-        "Marche": 7.019613405773684,
-        "Molise": 3.962576571965311,
-        "Piemonte": 6.775102585119329,
-        "Puglia": 8.177151738824069,
-        "Sardegna": 3.409267762696897,
-        "Sicilia": 6.623701780332346,
-        "Toscana": 6.215466599619729,
-        "Trentino-Alto Adige": 2.901107530907493,
-        "Umbria": 5.291097350618171,
-        "Valle d'Aosta": 2.170569141338901,
-        "Veneto": 11.87193983060794
-      },
-      "note": "ISPRA/SNPA Consumo di suolo: workbook ufficiale, dati fino al 2025. PULSE usa gli incrementi netti annuali comparabili 2016-2025 per Italia e regioni. Aggiornamento annuale.",
+      "checked_at": "2026-12-24T14:51:58.774196+00:00",
+      "note": "Errore di collegamento nell'ultimo refresh: ISPRA suolo: workbook regionale non valido; Remote end closed connection without response",
       "pillar": "Risorse idriche e suolo",
-      "pulse_annual_series": "2016-2025",
-      "release": "Workbook ufficiale ISPRA/SNPA, anno statistico 2025",
-      "series": [
-        {
-          "latest_period": "2025",
-          "latest_value": 9496.949999999999,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Italia",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 781.1,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Piemonte",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 30.48,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Valle d'Aosta",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 982.09,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Lombardia",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 108.44,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Trentino-Alto Adige",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 518.68,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Veneto",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 214.18,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Friuli-Venezia Giulia",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 30.6,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Liguria",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 357.27,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Emilia-Romagna",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 467.76,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Toscana",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 83.0,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Umbria",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 169.35,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Marche",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 1416.94,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Lazio",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 218.73,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Abruzzo",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 69.49,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Molise",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 671.45,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Campania",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 1095.56,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Puglia",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 126.9,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Basilicata",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 163.56,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Calabria",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 1595.28,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Sicilia",
-          "unit": "ettari"
-        },
-        {
-          "latest_period": "2025",
-          "latest_value": 396.09,
-          "name": "Consumo netto annuale di suolo",
-          "observations": 10,
-          "pillar": "Risorse idriche e suolo",
-          "status": "latest_public",
-          "territory": "Sardegna",
-          "unit": "ettari"
-        }
-      ],
-      "status": "feed",
-      "temporal_coverage": "2016-2025",
+      "status": "error",
       "url": "https://www.isprambiente.gov.it/it/attivita/suolo-e-territorio/suolo/il-consumo-di-suolo/i-dati-sul-consumo-di-suolo"
     },
     "ISPRA - IdroGEO": {
@@ -1029,20 +781,20 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-23T14:54:24.700143+00:00",
+      "checked_at": "2026-12-24T14:52:00.313499+00:00",
       "frequency": "Periodico / secondo aggiornamento IFFI-IdroGEO",
       "http_ok": true,
       "latest_period": "Inventario corrente",
       "note": "IdroGEO collegato e verificato tramite i pacchetti OpenData ufficiali IFFI (GeoJSON e Shapefile). Fonte territoriale a dettaglio puntuale/comunale, provinciale, regionale e nazionale. Aggiornamento periodico secondo gli aggiornamenti dell'inventario IFFI/IdroGEO; non viene forzata una frequenza annuale perché la fonte è un inventario geospaziale corrente e non una serie storica annuale omogenea.",
       "packages": [
         {
-          "content_length": 33747255.0,
+          "content_length": 33762673.0,
           "content_type": "application/zip",
           "name": "IFFI landslide points GeoJSON",
           "url": "https://idrogeo.isprambiente.it/opendata/frane/frane_piff_ispra_opendata.json.zip"
         },
         {
-          "content_length": 38145669.0,
+          "content_length": 38153301.0,
           "content_type": "application/zip",
           "name": "IFFI landslide points Shapefile",
           "url": "https://idrogeo.isprambiente.it/opendata/frane/frane_piff_ispra_opendata.zip"
@@ -1068,7 +820,7 @@
       "administrative_levels": [
         "Italia"
       ],
-      "checked_at": "2026-12-23T14:54:24.700758+00:00",
+      "checked_at": "2026-12-24T14:52:00.314247+00:00",
       "frequency": "Annuale",
       "http_ok": true,
       "latest_period": "2025",
@@ -1105,9 +857,9 @@
       "candidate_downloads": [
         "https://emissioni.sina.isprambiente.it/wp-content/uploads/2026/04/Emissioni-GHG-Sintesi-2026.xlsx"
       ],
-      "checked_at": "2026-12-23T14:54:28.689677+00:00",
+      "checked_at": "2026-12-24T14:52:04.664208+00:00",
       "http_ok": true,
-      "landing_sha256": "3f41a81a4c2ac3fdc51b26d6c863e4a02fc84ab30f4df17ba406940855e74f40",
+      "landing_sha256": "374ece5cff361aadb3d326b928f474f6438c85844a71866dddafb3111bf02a0c",
       "latest_period": "2024",
       "note": "Inventario GHG ISPRA 1990-2024 acquisito dal workbook ufficiale; 2 serie monitorate e 2 segnali PULSE.",
       "pillar": "Crisi climatica e decarbonizzazione",
@@ -1142,7 +894,7 @@
       "url": "https://emissioni.sina.isprambiente.it/serie-storiche-emissioni-di-gas-serra-sintesi/"
     },
     "ISPRA - Risorse idriche": {
-      "checked_at": "2026-12-23T14:54:30.012781+00:00",
+      "checked_at": "2026-12-24T14:52:06.127400+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: HTTP Error 404: Not Found",
       "pillar": "Risorse idriche e suolo",
       "status": "error",
@@ -1156,7 +908,7 @@
         "Regione",
         "Italia"
       ],
-      "checked_at": "2026-12-23T14:54:40.830079+00:00",
+      "checked_at": "2026-12-24T14:52:12.826708+00:00",
       "frequency": "Annuale; dati quasi-real-time aggiornati giornalmente",
       "http_ok": true,
       "latest_assessment_period": "2025",
@@ -1200,35 +952,35 @@
       "url": "https://www.isprambiente.gov.it/it/banche-dati/banche-dati-folder/aria/qualita-dellaria"
     },
     "ISTAT - Ambiente urbano": {
-      "checked_at": "2026-12-23T14:59:13.062857+00:00",
+      "checked_at": "2026-12-24T14:56:45.961777+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: <urlopen error [Errno 110] Connection timed out>",
       "pillar": "Multi-pilastro GREEN",
       "status": "error",
       "url": "https://www.istat.it/comunicato-stampa/ambiente-urbano-anno-2024/"
     },
     "ISTAT - Indicatori SDGs": {
-      "checked_at": "2026-12-23T15:03:47.494896+00:00",
+      "checked_at": "2026-12-24T15:01:20.393484+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: <urlopen error [Errno 110] Connection timed out>",
       "pillar": "Multi-pilastro GREEN",
       "status": "error",
       "url": "https://www.istat.it/statistiche-per-temi/focus/benessere-e-sostenibilita/obiettivi-di-sviluppo-sostenibile/gli-indicatori-istat/"
     },
     "ISTAT - Mappa dei rischi dei comuni italiani": {
-      "checked_at": "2026-12-23T15:04:47.525091+00:00",
-      "note": "Errore di collegamento nell'ultimo refresh: HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7f7d35ba9dd0>, 'Connection to www.istat.it timed out. (connect timeout=60)'))",
+      "checked_at": "2026-12-24T15:02:20.848854+00:00",
+      "note": "Errore di collegamento nell'ultimo refresh: HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7fccd315d090>, 'Connection to www.istat.it timed out. (connect timeout=60)'))",
       "pillar": "Risorse idriche e suolo",
       "status": "error",
       "url": "https://www.istat.it/wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it"
     },
     "ISTAT - Statistiche sull'acqua": {
-      "checked_at": "2026-12-23T15:08:50.855741+00:00",
+      "checked_at": "2026-12-24T15:06:24.592344+00:00",
       "note": "Errore di collegamento nell'ultimo refresh: <urlopen error timed out>",
       "pillar": "Risorse idriche e suolo",
       "status": "error",
       "url": "https://www.istat.it/comunicato-stampa/le-statistiche-sullacqua-anni-2023-2025/"
     },
     "Terna - Portale Dati del sistema elettrico": {
-      "checked_at": "2026-12-23T15:08:54.690246+00:00",
+      "checked_at": "2026-12-24T15:06:29.080099+00:00",
       "frequency": "Annuale",
       "http_ok": true,
       "latest_period": "2025",
