@@ -1,12 +1,12 @@
 {
-  "last_check_at": "2026-12-25T13:48:49+00:00",
-  "latest_check_errors": 0,
+  "last_check_at": "2026-12-25T14:46:12+00:00",
+  "latest_check_errors": 2,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
     "green": {
       "events_added_or_updated": 0,
-      "events_validated": 43,
-      "last_attempt_at": "2026-12-24T15:06:29+00:00",
+      "events_validated": 409,
+      "last_attempt_at": "2026-12-25T14:48:37+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "message": "Controllo Green: cache e credenziali mancanti non sono nuovi dati.",
       "sources_blocked": [
@@ -39,49 +39,25 @@
           "latest_period": "",
           "source": "ISPRA - Risorse idriche",
           "status": "error"
-        },
-        {
-          "error": "Errore di collegamento nell'ultimo refresh: <urlopen error [Errno 110] Connection timed out>",
-          "latest_period": "",
-          "source": "ISTAT - Ambiente urbano",
-          "status": "error"
-        },
-        {
-          "error": "Errore di collegamento nell'ultimo refresh: <urlopen error [Errno 110] Connection timed out>",
-          "latest_period": "",
-          "source": "ISTAT - Indicatori SDGs",
-          "status": "error"
-        },
-        {
-          "error": "Errore di collegamento nell'ultimo refresh: HTTPSConnectionPool(host='www.istat.it', port=443): Max retries exceeded with url: /wp-content/themes/EGPbs5-child/inc/mappa-rischi/?lang=it (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.istat.it', port=443) at 0x7fccd315d090>, 'Connection to www.istat.it timed out. (connect timeout=60)'))",
-          "latest_period": "",
-          "source": "ISTAT - Mappa dei rischi dei comuni italiani",
-          "status": "error"
-        },
-        {
-          "error": "Errore di collegamento nell'ultimo refresh: <urlopen error timed out>",
-          "latest_period": "",
-          "source": "ISTAT - Statistiche sull'acqua",
-          "status": "error"
         }
       ],
-      "sources_error": 7,
+      "sources_error": 3,
       "sources_total": 19,
-      "sources_with_events": 10,
+      "sources_with_events": 13,
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 19111,
+      "articles_total": 19130,
       "feeds_configured": 73,
       "feeds_failed": 3,
       "feeds_reached": 70,
-      "ieri": 334,
+      "ieri": 338,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-25T13:49:02+00:00",
-      "last_success_at": "2026-12-25T13:49:02+00:00",
+      "last_attempt_at": "2026-12-25T14:46:25+00:00",
+      "last_success_at": "2026-12-25T14:46:25+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 160,
+      "oggi": 169,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
@@ -104,19 +80,21 @@
     },
     "territori": {
       "connected_series": 3,
-      "deferred_series": 18,
+      "deferred_series": 16,
       "events_added_or_updated": 0,
       "events_validated": 21,
-      "failed_series": 0,
+      "failed_series": 2,
       "fallback_series": 18,
-      "last_attempt_at": "2026-12-24T15:07:09+00:00",
+      "last_attempt_at": "2026-12-25T14:51:09+00:00",
       "last_success_at": "2026-11-28T16:20:55+00:00",
       "message": "SDMX: serie non previste nel lotto distinte da errori e ultimo periodo verificato.",
       "observations_new_or_revised": 0,
       "stale_or_failed_series": [
-        "Fatturato dei servizi",
-        "Vendite al dettaglio",
-        "Prezzi all'importazione",
+        "Tasso di disoccupazione",
+        "Tasso di disoccupazione giovanile",
+        "Disoccupati",
+        "Tasso di inattività",
+        "Inattivi",
         "Arrivi turistici",
         "Presenze turistiche"
       ],
