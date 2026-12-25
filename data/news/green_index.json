@@ -1,18 +1,21 @@
 {
-  "generated_at": "2026-12-24T19:59:30.032229+00:00",
+  "generated_at": "2026-12-25T00:15:59.297096+00:00",
   "type": "editorial_news_index_not_api_observations",
   "articles_file": "data/news/articles.json",
   "statistics_file": "data/pulse_events.tsv",
   "data_status_file": "data/pulse_green_status.json",
   "source_publication_dates_preserved": true,
   "counts": {
-    "oggi": 19,
-    "ieri": 50,
-    "archivio": 2238,
+    "oggi": 1,
+    "ieri": 20,
+    "archivio": 2289,
     "officially_verified_stories": 8,
-    "press_reports_pending_primary_verification": 2299
+    "press_reports_pending_primary_verification": 2302
   },
   "oggi": [
+    "PULSE-MEDIA-440D87A639BDA03752DF"
+  ],
+  "ieri": [
     "PULSE-MEDIA-D5A2C517B76DBC90A907",
     "PULSE-MEDIA-F5E90A78628EC3BD0F9A",
     "PULSE-MEDIA-4D62575A9D6132F0F54A",
@@ -23,6 +26,7 @@
     "PULSE-MEDIA-0EEF85B162699B33E833",
     "PULSE-MEDIA-B68BC9E4B8C4C0BFD6F6",
     "PULSE-MEDIA-75D88797F8FEDE4C951E",
+    "PULSE-MEDIA-84E3DA78710314DCF985",
     "PULSE-MEDIA-B19C3AF5B412F1EFFEDD",
     "PULSE-MEDIA-DBC23EC0407CA7DF28D2",
     "PULSE-MEDIA-57084D6F6DCFAE770A47",
@@ -33,7 +37,7 @@
     "PULSE-MEDIA-7917BCEC07A754A1F5C0",
     "PULSE-MEDIA-626BD298B27EF3887BE2"
   ],
-  "ieri": [
+  "archivio": [
     "PULSE-MEDIA-7FAB78825445DCD1C7A0",
     "PULSE-MEDIA-46FFBCAD8E15CBACA3C7",
     "PULSE-MEDIA-ACEBC74F8BCA1124B2CB",
@@ -69,6 +73,7 @@
     "PULSE-MEDIA-C5E67170C47B9E14F3D8",
     "PULSE-MEDIA-D91A0C25FF0A557F3C2D",
     "PULSE-MEDIA-77661EC37044144D0CD0",
+    "PULSE-MEDIA-2135D51DCE4BD576097D",
     "PULSE-MEDIA-76E5F369D786D7700EA6",
     "PULSE-MEDIA-0A58C5CF8F43E6F95C18",
     "PULSE-MEDIA-8AE5270DCF96CDF6CAEA",
@@ -83,9 +88,7 @@
     "PULSE-MEDIA-14C6CBB6BA9EAC6568FB",
     "PULSE-MEDIA-E8102E72A14FF45167CA",
     "PULSE-MEDIA-EC2108C91F59A561EEC2",
-    "PULSE-MEDIA-7013158D7603F70AA708"
-  ],
-  "archivio": [
+    "PULSE-MEDIA-7013158D7603F70AA708",
     "PULSE-MEDIA-6EC25289C82A1B3B1731",
     "PULSE-MEDIA-52366CFDE9160C8343D8",
     "PULSE-MEDIA-145D46B4AB26CA629CB0",
