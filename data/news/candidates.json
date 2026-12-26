@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T19:51:01.296658+00:00",
+  "generated_at": "2026-12-26T00:00:02.554603+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 31
+      "items_fetched": 32
     },
     {
       "radar": "Google News - economia lavoro",
@@ -74,12 +74,12 @@
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 61
+      "items_fetched": 60
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
       "status": "radar_fetched",
-      "items_fetched": 66
+      "items_fetched": 67
     },
     {
       "radar": "Google News - Italia popolazione e territori",
@@ -129,12 +129,12 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 8
+      "items_fetched": 9
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 61
+      "items_fetched": 60
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 49
+      "items_fetched": 53
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 47
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -173,8 +173,8 @@
     },
     {
       "radar": "CNR - Notizie ufficiali",
-      "status": "radar_fetched",
-      "items_fetched": 20
+      "status": "radar_error",
+      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 7
+      "items_fetched": 6
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -238,8 +238,8 @@
     },
     {
       "radar": "Google News - AGI ricerche e dati",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Il Messaggero statistiche",
@@ -259,12 +259,12 @@
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 43
+      "items_fetched": 42
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 53
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -314,7 +314,7 @@
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 10",
       "status": "radar_fetched",
-      "items_fetched": 100
+      "items_fetched": 99
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 11",
@@ -334,7 +334,7 @@
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 14",
       "status": "radar_fetched",
-      "items_fetched": 100
+      "items_fetched": 93
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 15",
