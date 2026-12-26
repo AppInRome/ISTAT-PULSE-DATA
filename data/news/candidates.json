@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:05:43.739602+00:00",
+  "generated_at": "2026-12-26T21:50:45.778200+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 40
+      "items_fetched": 42
     },
     {
       "radar": "Google News - economia lavoro",
@@ -69,12 +69,12 @@
     {
       "radar": "Google News - Italia salute e welfare",
       "status": "radar_fetched",
-      "items_fetched": 58
+      "items_fetched": 59
     },
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 59
+      "items_fetched": 57
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
@@ -134,7 +134,7 @@
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 61
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 51
+      "items_fetched": 47
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 56
+      "items_fetched": 53
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -203,8 +203,8 @@
     },
     {
       "radar": "Repubblica - Homepage",
-      "status": "radar_error",
-      "error": "HTTP Error 403: Forbidden"
+      "status": "radar_fetched",
+      "items_fetched": 30
     },
     {
       "radar": "Il Messaggero - Notizie",
@@ -254,17 +254,17 @@
     {
       "radar": "Google News - Fanpage dati e statistiche",
       "status": "radar_fetched",
-      "items_fetched": 95
+      "items_fetched": 90
     },
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 50
+      "items_fetched": 51
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 58
+      "items_fetched": 59
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -298,8 +298,8 @@
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 07",
-      "status": "radar_error",
-      "error": "<urlopen error _ssl.c:1001: The handshake operation timed out>"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · agenzie · gruppo 08",
@@ -314,7 +314,7 @@
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 10",
       "status": "radar_fetched",
-      "items_fetched": 99
+      "items_fetched": 87
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 11",
@@ -329,12 +329,12 @@
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 13",
       "status": "radar_fetched",
-      "items_fetched": 84
+      "items_fetched": 82
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 14",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 56
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 15",
