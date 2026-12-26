@@ -1,12 +1,12 @@
 {
-  "last_check_at": "2026-12-26T13:04:52+00:00",
-  "latest_check_errors": 0,
+  "last_check_at": "2026-12-26T14:10:17+00:00",
+  "latest_check_errors": 2,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
     "green": {
       "events_added_or_updated": 0,
-      "events_validated": 409,
-      "last_attempt_at": "2026-12-25T14:48:37+00:00",
+      "events_validated": 424,
+      "last_attempt_at": "2026-12-26T14:12:18+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "message": "Controllo Green: cache e credenziali mancanti non sono nuovi dati.",
       "sources_blocked": [
@@ -29,35 +29,29 @@
           "status": "feed"
         },
         {
-          "error": "Errore di collegamento nell'ultimo refresh: ISPRA suolo: workbook regionale non valido; Remote end closed connection without response",
-          "latest_period": "",
-          "source": "ISPRA - Consumo di suolo e indicatori territoriali",
-          "status": "error"
-        },
-        {
           "error": "Errore di collegamento nell'ultimo refresh: HTTP Error 404: Not Found",
           "latest_period": "",
           "source": "ISPRA - Risorse idriche",
           "status": "error"
         }
       ],
-      "sources_error": 3,
+      "sources_error": 2,
       "sources_total": 19,
-      "sources_with_events": 13,
+      "sources_with_events": 14,
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 19436,
+      "articles_total": 19469,
       "feeds_configured": 73,
-      "feeds_failed": 3,
-      "feeds_reached": 70,
-      "ieri": 241,
+      "feeds_failed": 4,
+      "feeds_reached": 69,
+      "ieri": 244,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-26T13:05:06+00:00",
-      "last_success_at": "2026-12-26T13:05:06+00:00",
+      "last_attempt_at": "2026-12-26T14:10:30+00:00",
+      "last_success_at": "2026-12-26T14:10:30+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 178,
+      "oggi": 203,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
@@ -79,22 +73,21 @@
       "status": "ok"
     },
     "territori": {
-      "connected_series": 3,
+      "connected_series": 5,
       "deferred_series": 16,
       "events_added_or_updated": 0,
       "events_validated": 21,
-      "failed_series": 2,
-      "fallback_series": 18,
-      "last_attempt_at": "2026-12-25T14:51:09+00:00",
+      "failed_series": 0,
+      "fallback_series": 16,
+      "last_attempt_at": "2026-12-26T14:13:03+00:00",
       "last_success_at": "2026-11-28T16:20:55+00:00",
       "message": "SDMX: serie non previste nel lotto distinte da errori e ultimo periodo verificato.",
       "observations_new_or_revised": 0,
       "stale_or_failed_series": [
-        "Tasso di disoccupazione",
-        "Tasso di disoccupazione giovanile",
-        "Disoccupati",
-        "Tasso di inattività",
-        "Inattivi",
+        "Produzione industriale",
+        "Fatturato industriale",
+        "Fiducia delle costruzioni",
+        "Fiducia del commercio",
         "Arrivi turistici",
         "Presenze turistiche"
       ],
