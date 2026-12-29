@@ -1,12 +1,12 @@
 {
-  "last_check_at": "2026-12-29T15:01:59+00:00",
-  "latest_check_errors": 0,
+  "last_check_at": "2026-12-29T15:46:33+00:00",
+  "latest_check_errors": 2,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
     "green": {
       "events_added_or_updated": 0,
       "events_validated": 409,
-      "last_attempt_at": "2026-12-29T02:26:44+00:00",
+      "last_attempt_at": "2026-12-29T15:48:10+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "message": "Controllo Green: cache e credenziali mancanti non sono nuovi dati.",
       "sources_blocked": [
@@ -47,17 +47,17 @@
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 20675,
+      "articles_total": 20843,
       "feeds_configured": 73,
-      "feeds_failed": 58,
-      "feeds_reached": 15,
-      "ieri": 515,
+      "feeds_failed": 6,
+      "feeds_reached": 67,
+      "ieri": 508,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-29T15:03:12+00:00",
-      "last_success_at": "2026-12-29T15:03:12+00:00",
+      "last_attempt_at": "2026-12-29T15:46:47+00:00",
+      "last_success_at": "2026-12-29T15:46:47+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 184,
+      "oggi": 369,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
@@ -79,22 +79,19 @@
       "status": "ok"
     },
     "territori": {
-      "connected_series": 5,
-      "deferred_series": 16,
+      "connected_series": 3,
+      "deferred_series": 18,
       "events_added_or_updated": 0,
       "events_validated": 21,
       "failed_series": 0,
-      "fallback_series": 16,
-      "last_attempt_at": "2026-12-29T02:27:38+00:00",
+      "fallback_series": 18,
+      "last_attempt_at": "2026-12-29T15:49:16+00:00",
       "last_success_at": "2026-11-28T16:20:55+00:00",
       "message": "SDMX: serie non previste nel lotto distinte da errori e ultimo periodo verificato.",
       "observations_new_or_revised": 0,
       "stale_or_failed_series": [
-        "Prezzi al consumo NIC",
         "Fatturato dei servizi",
         "Vendite al dettaglio",
-        "Clima di fiducia delle imprese",
-        "Fiducia dei consumatori",
         "Prezzi all'importazione",
         "Arrivi turistici",
         "Presenze turistiche"
