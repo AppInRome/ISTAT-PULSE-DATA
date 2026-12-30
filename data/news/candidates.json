@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T14:20:55.654834+00:00",
+  "generated_at": "2026-12-30T15:06:49.750399+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 34
+      "items_fetched": 33
     },
     {
       "radar": "Google News - economia lavoro",
@@ -64,12 +64,12 @@
     {
       "radar": "Google News - Italia lavoro e imprese",
       "status": "radar_fetched",
-      "items_fetched": 59
+      "items_fetched": 60
     },
     {
       "radar": "Google News - Italia salute e welfare",
       "status": "radar_fetched",
-      "items_fetched": 60
+      "items_fetched": 61
     },
     {
       "radar": "Google News - Italia scuola e università",
@@ -79,7 +79,7 @@
     {
       "radar": "Google News - Italia ambiente energia mobilità",
       "status": "radar_fetched",
-      "items_fetched": 65
+      "items_fetched": 67
     },
     {
       "radar": "Google News - Italia popolazione e territori",
@@ -144,12 +144,12 @@
     {
       "radar": "PULSE Italia - Nord e Centro",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 58
     },
     {
       "radar": "PULSE Italia - Sud e Isole",
-      "status": "radar_fetched",
-      "items_fetched": 56
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -174,7 +174,7 @@
     {
       "radar": "CNR - Notizie ufficiali",
       "status": "radar_error",
-      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -233,8 +233,8 @@
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "Google News - AGI ricerche e dati",
@@ -243,8 +243,8 @@
     },
     {
       "radar": "Google News - Il Messaggero statistiche",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "Google News - Milano Finanza dati",
@@ -259,12 +259,12 @@
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 56
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 59
+      "items_fetched": 58
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
@@ -278,8 +278,8 @@
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 03",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 04",
@@ -338,8 +338,8 @@
     },
     {
       "radar": "PULSE 80 testate · specializzate · gruppo 15",
-      "status": "radar_fetched",
-      "items_fetched": 100
+      "status": "radar_error",
+      "error": "provider_rate_limited"
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 16",
@@ -348,8 +348,8 @@
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 17",
-      "status": "radar_error",
-      "error": "provider_rate_limited"
+      "status": "radar_fetched",
+      "items_fetched": 100
     },
     {
       "radar": "PULSE 80 testate · locali · gruppo 18",
