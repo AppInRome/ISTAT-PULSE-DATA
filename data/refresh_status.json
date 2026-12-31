@@ -1,12 +1,12 @@
 {
-  "last_check_at": "2026-12-31T14:33:23+00:00",
-  "latest_check_errors": 0,
+  "last_check_at": "2026-12-31T15:17:11+00:00",
+  "latest_check_errors": 2,
   "note": "Notizie, DEMO, Green e SDMX hanno controlli distinti; seguono la frequenza dei rispettivi servizi API. Un controllo non equivale a nuove osservazioni. Le APK installate non sono modificate dal repository.",
   "sections": {
     "green": {
       "events_added_or_updated": 0,
       "events_validated": 409,
-      "last_attempt_at": "2026-12-30T15:09:59+00:00",
+      "last_attempt_at": "2026-12-31T15:19:46+00:00",
       "last_success_at": "2026-11-25T20:08:56+00:00",
       "message": "Controllo Green: cache e credenziali mancanti non sono nuovi dati.",
       "sources_blocked": [
@@ -47,17 +47,17 @@
       "status": "degraded"
     },
     "notizie": {
-      "articles_total": 21794,
+      "articles_total": 21819,
       "feeds_configured": 73,
-      "feeds_failed": 4,
-      "feeds_reached": 69,
-      "ieri": 553,
+      "feeds_failed": 3,
+      "feeds_reached": 70,
+      "ieri": 561,
       "ieri_stampa": 0,
       "ieri_verificati": 0,
-      "last_attempt_at": "2026-12-31T14:33:35+00:00",
-      "last_success_at": "2026-12-31T14:33:35+00:00",
+      "last_attempt_at": "2026-12-31T15:17:26+00:00",
+      "last_success_at": "2026-12-31T15:17:26+00:00",
       "message": "Radar titoli originali: nessuna elaborazione editoriale, grafico o AI.",
-      "oggi": 250,
+      "oggi": 267,
       "oggi_stampa": 0,
       "oggi_verificati": 0,
       "status": "ok"
@@ -85,12 +85,17 @@
       "events_validated": 21,
       "failed_series": 0,
       "fallback_series": 16,
-      "last_attempt_at": "2026-12-30T15:11:49+00:00",
+      "last_attempt_at": "2026-12-31T15:20:32+00:00",
       "last_success_at": "2026-12-30T15:11:49+00:00",
       "message": "SDMX: serie non previste nel lotto distinte da errori e ultimo periodo verificato.",
       "observations_new_or_revised": 0,
-      "stale_or_failed_series": [],
-      "status": "ok"
+      "stale_or_failed_series": [
+        "Produzione industriale",
+        "Fatturato industriale",
+        "Fiducia delle costruzioni",
+        "Fiducia del commercio"
+      ],
+      "status": "degraded"
     }
   },
   "version": 1
