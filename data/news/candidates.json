@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:45:20.082022+00:00",
+  "generated_at": "2027-01-01T14:58:24.606697+00:00",
   "candidates": [
     {
       "radar": "ISTAT - Aggiornamenti ufficiali",
@@ -14,7 +14,7 @@
     {
       "radar": "Google News - statistiche Italia",
       "status": "radar_fetched",
-      "items_fetched": 40
+      "items_fetched": 41
     },
     {
       "radar": "Google News - economia lavoro",
@@ -24,7 +24,7 @@
     {
       "radar": "Google News - salute scuola ambiente",
       "status": "radar_fetched",
-      "items_fetched": 67
+      "items_fetched": 66
     },
     {
       "radar": "Repubblica Economia",
@@ -64,7 +64,7 @@
     {
       "radar": "Google News - Italia lavoro e imprese",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 58
     },
     {
       "radar": "Google News - Italia salute e welfare",
@@ -74,12 +74,12 @@
     {
       "radar": "Google News - Italia scuola e università",
       "status": "radar_fetched",
-      "items_fetched": 65
+      "items_fetched": 63
     },
     {
       "radar": "Google News - Italia ambiente energia mobilità",
       "status": "radar_fetched",
-      "items_fetched": 78
+      "items_fetched": 63
     },
     {
       "radar": "Google News - Italia popolazione e territori",
@@ -129,12 +129,12 @@
     {
       "radar": "PULSE osservatori ufficiali 9/9",
       "status": "radar_fetched",
-      "items_fetched": 14
+      "items_fetched": 11
     },
     {
       "radar": "PULSE Italia - dati di regioni province comuni",
       "status": "radar_fetched",
-      "items_fetched": 67
+      "items_fetched": 65
     },
     {
       "radar": "PULSE Italia - stampa locale e agenzie",
@@ -149,7 +149,7 @@
     {
       "radar": "PULSE Italia - Sud e Isole",
       "status": "radar_fetched",
-      "items_fetched": 52
+      "items_fetched": 49
     },
     {
       "radar": "RaiNews - Notizie italiane",
@@ -173,8 +173,8 @@
     },
     {
       "radar": "CNR - Notizie ufficiali",
-      "status": "radar_fetched",
-      "items_fetched": 20
+      "status": "radar_error",
+      "error": "<urlopen error [SSL: DH_KEY_TOO_SMALL] dh key too small (_ssl.c:1018)>"
     },
     {
       "radar": "SINAB - Notizie ufficiali bio",
@@ -229,7 +229,7 @@
     {
       "radar": "Google News - MSN Italia dati statistici",
       "status": "radar_fetched",
-      "items_fetched": 5
+      "items_fetched": 6
     },
     {
       "radar": "Google News - Il Fatto Quotidiano dati",
@@ -254,17 +254,17 @@
     {
       "radar": "Google News - Fanpage dati e statistiche",
       "status": "radar_fetched",
-      "items_fetched": 95
+      "items_fetched": 88
     },
     {
       "radar": "Google News - Tasse redditi casa",
       "status": "radar_fetched",
-      "items_fetched": 57
+      "items_fetched": 50
     },
     {
       "radar": "Google News - Disuguaglianze e famiglie",
       "status": "radar_fetched",
-      "items_fetched": 63
+      "items_fetched": 61
     },
     {
       "radar": "PULSE 80 testate · nazionali · gruppo 01",
