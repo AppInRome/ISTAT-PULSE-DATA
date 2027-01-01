@@ -1,18 +1,20 @@
 {
-  "generated_at": "2027-01-01T14:58:24.606697+00:00",
+  "generated_at": "2027-01-01T15:49:07.751689+00:00",
   "type": "editorial_news_index_not_api_observations",
   "articles_file": "data/news/articles.json",
   "statistics_file": "data/pulse_observations.tsv",
   "data_status_file": "data/pulse_observations_manifest.json",
   "source_publication_dates_preserved": true,
   "counts": {
-    "oggi": 26,
+    "oggi": 27,
     "ieri": 78,
-    "archivio": 4918,
+    "archivio": 4919,
     "officially_verified_stories": 11,
-    "press_reports_pending_primary_verification": 5011
+    "press_reports_pending_primary_verification": 5013
   },
   "oggi": [
+    "PULSE-MEDIA-FEA7940E40017DFB92A7",
+    "PULSE-MEDIA-EC18908E3DE881E89B50",
     "PULSE-MEDIA-881F0B6600638B8E9D5C",
     "PULSE-MEDIA-1A4A0986A9C614138DE7",
     "PULSE-MEDIA-262A80E887C5376E2705",
@@ -36,7 +38,6 @@
     "PULSE-MEDIA-EB91E07363EF2435D328",
     "PULSE-MEDIA-537AE8EE14B740E7257E",
     "PULSE-MEDIA-9E3E349BF3B6964FB5EC",
-    "PULSE-MEDIA-EC18908E3DE881E89B50",
     "PULSE-MEDIA-78492979CC95E365864D",
     "PULSE-MEDIA-723283A3BFE7154C959F"
   ],
@@ -269,6 +270,7 @@
     "PULSE-MEDIA-C068ED2A8CFC78C30F66",
     "PULSE-MEDIA-E6BD936D2B6CA0A761ED",
     "PULSE-MEDIA-FA04B0F4F7D88E0843B5",
+    "PULSE-MEDIA-752C3B59F1A4EABD5266",
     "PULSE-MEDIA-9738D69F1D3B0F307B15",
     "PULSE-MEDIA-B6A9896B9B043E824504",
     "PULSE-MEDIA-AE1DF1399BCEFCA54DE9",
